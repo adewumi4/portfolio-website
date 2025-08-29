@@ -1,0 +1,144 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap');
+:root{
+    --primary-black: #191A23;
+}
+
+body{
+    padding: 0;
+    margin: 0;
+    background-color: whitesmoke;
+    font-family: "Space Grotesk", sans-serif;
+}
+header{
+    width: 100%;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+}
+nav{
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    /* flex-wrap: wrap; */
+}
+.logo-img img{
+    width: 2em;
+    height: 2em;
+    object-fit: cover;
+}
+.logo{
+    display: inherit;
+    align-items: center;
+    gap: 10px;
+}
+.links{
+    display: inherit;
+    gap: 20px;
+    align-items: center;
+}
+.links a{
+    color: var(--primary-black);
+    text-decoration: none;
+    font-size: 1.2rem;
+}
+.btn{
+    border-radius: 8px;
+    padding: 1em;
+    border: 1px solid var(--primary-black);
+}
+.menu{
+    display: none;
+    font-size: 1.4rem;
+}
+
+main{
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+}
+.wrapper{
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+}
+.hero--section{
+    width: 100%;
+    justify-content: space-between;
+    display: flex;
+}
+.company-logo{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.box img{
+    width: fit-content;
+    height: fit-content;
+    object-fit: cover;
+}
+
+
+.right img{
+    object-fit: contain;
+}
+
+.left h1{
+    font-size: 3rem;
+}
+.left p{
+    font-size: 1.2rem;
+    text-align: justify;
+}
+.left button{
+    background-color: var(--primary-black);
+    cursor: pointer;
+    border: 1px solid var(--primary-black);
+    border-radius: 8px;
+    color: white;
+    font-size: 1rem;
+    padding: 1rem;
+    font-family: "Space Grotesk", sans-serif;
+}
+footer{
+    background-color: white;
+    margin-top: 10px;
+}
+.copyright{
+    font-size: 1.5rem;
+    text-align: center;
+    font-weight: bold;
+}
+@media (max-width: 820px){
+    .links{
+        display: none;
+    }
+    .menu{
+        display: block;
+    }
+    .hero--section{
+        flex-direction: column;
+    }
+
+}
+@media (max-width: 480px){
+    .links{
+        display: none;
+    }
+    .menu{
+        display: block;
+    }
+    .hero--section{
+        flex-direction: column;
+    }
+    .right img{
+        width: 92%;
+    }
+    .right{
+        margin-top: 20px;
+    }
+    .left button{
+        width:100%;
+    }
+}
